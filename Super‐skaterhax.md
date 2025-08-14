@@ -24,4 +24,5 @@ https://github.com/zoogie/super-skaterhax/releases<br>
 15. Запустите nimdsphax из списка приложений.
 16. Вы окажетесь в SafeB9SInstaller, введите комбинацию, запрашиваемую на верхнем экране. После установки, нажмите :nintendo_letter_a:
 17. Вы окажетесь в меню настройки Luma, выставите параметры, как на фото ниже, после чего нажмите :nintendo_option_start:
+![Luma_setting](https://github.com/user-attachments/assets/531a4116-162b-4262-b059-8d0ae07d81f4)
 18. Переходите к ⁠Завершение настройки
