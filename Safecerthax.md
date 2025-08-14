@@ -41,6 +41,6 @@ ssloth.nintendohomebrew.com<br>
 ‼️Внимание! Не включайте пункт enable game patching до обновления консоли‼️<br>
 
 18. Вы окажетесь в меню настройки Luma, выставите параметры, как на фото ниже, после чего нажмите :nintendo_option_start:<br>
-<img width="750" height="462" alt="luma_settings" src="https://github.com/user-attachments/assets/2b2acb2f-59df-4185-b013-e4230cafb92c" />
+<img width="750" height="462" alt="luma_settings" src="https://github.com/user-attachments/assets/2b2acb2f-59df-4185-b013-e4230cafb92c" /><br>
 19. Восстановите ваши интернет-настройки, снова выставив «Нет» в настройках прокси.<br>
 20. Переходите к ⁠Завершение настройки<br>
