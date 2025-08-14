@@ -13,4 +13,5 @@ http://soundhax.com/<br>
 8. Вы окажетесь в SafeB9SInstaller, введите комбинацию, запрашиваемую на верхнем экране. После установки, нажмите :nintendo_letter_a:<br>
 ‼️Внимание! Не включайте пункт enable game patching до обновления консоли‼️<br>
 9. Вы окажетесь в меню настройки Luma, выставите параметры, как на фото ниже, после чего нажмите :nintendo_option_start:<br>
+![Luma_setting](https://github.com/user-attachments/assets/531a4116-162b-4262-b059-8d0ae07d81f4)
 10. Переходите к ⁠Завершение настройки<br>
