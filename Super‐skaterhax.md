@@ -20,9 +20,9 @@ https://github.com/zoogie/super-skaterhax/releases<br>
 12. Нажмите :nintendo_letter_b:, чтобы закрыть меню настроек<br>
 13. Дальше необходимо действовать быстро. Нажмите home, чтобы выйти из браузера и сразу же зайдите обратно. Нажмите на кнопку “GO GO!” (Если появятся какие-либо сообщения- прокликайте их с помощью :nintendo_letter_a:)<br>
 Прим. Может потребоваться несколько попыток. Если консоль зависнет на красном или желтом экране, повторите действия с 7 шага. <br>
-14. Вы окажетесь в Homebrew Launcher
-15. Запустите nimdsphax из списка приложений.
-16. Вы окажетесь в SafeB9SInstaller, введите комбинацию, запрашиваемую на верхнем экране. После установки, нажмите :nintendo_letter_a:
-17. Вы окажетесь в меню настройки Luma, выставите параметры, как на фото ниже, после чего нажмите :nintendo_option_start:
-<img width="750" height="462" alt="luma_settings" src="https://github.com/user-attachments/assets/2b2acb2f-59df-4185-b013-e4230cafb92c" />
-18. Переходите к ⁠Завершение настройки
+14. Вы окажетесь в Homebrew Launcher<br>
+15. Запустите nimdsphax из списка приложений.<br>
+16. Вы окажетесь в SafeB9SInstaller, введите комбинацию, запрашиваемую на верхнем экране. После установки, нажмите :nintendo_letter_a:<br>
+17. Вы окажетесь в меню настройки Luma, выставите параметры, как на фото ниже, после чего нажмите :nintendo_option_start:<br>
+<img width="750" height="462" alt="luma_settings" src="https://github.com/user-attachments/assets/2b2acb2f-59df-4185-b013-e4230cafb92c" /><br>
+18. Переходите к ⁠[Завершение настройки](https://github.com/Dima353/Text/wiki/%D0%97%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8)<br>
