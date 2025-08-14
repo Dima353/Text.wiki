@@ -32,8 +32,8 @@ https://github.com/zoogie/MSET9/releases/latest<br>
 27. Верните карту в консоль, ‼️все еще не касаясь сенсора или кнопок‼️<br>
 28. Если все пройдет удачно, вы загрузитесь в SafeB9SInstaller<br>
 29. Введите комбинацию, запрашиваемую на верхнем экране.<br>
-После установки, нажмите :nintendo_letter_a:<br>
-30. Вы окажетесь в меню настройки Luma, выставите параметры, как на фото ниже, после чего нажмите :nintendo_option_start:<br>
+После установки, нажмите <img width="20" height="20" alt="A_button" src="https://github.com/user-attachments/assets/a31d1941-31ff-46d0-80f7-8de681181444" /><br>
+30. Вы окажетесь в меню настройки Luma, выставите параметры, как на фото ниже, после чего нажмите <img width="25" height="25" alt="START" src="https://github.com/user-attachments/assets/62e2e4de-8371-48d4-ad49-aaf1c378b3bc" /><br>
 31. Выключите консоль<br>
 32. Вставьте карту в компьютер<br>
 33. Запустите с ‼️карты‼️ файл mset9.bat (именно .bat, а не соседний ему файл .py)<br>

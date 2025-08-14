@@ -34,13 +34,13 @@ ssloth.nintendohomebrew.com<br>
 <img width="320" height="240" alt="Step14" src="https://github.com/user-attachments/assets/6f4bab65-1b0c-4d0a-9212-4d95c3a7a02c" /><br>
 15. Выйдите из настроек и выключите консоль.<br>
 Загрузитесь в безопасный режим - включите консоль, удерживая комбинацию клавиш<br>
-:nintendo_shift_l: + :nintendo_shift_r: +:nintendo_dpad_up: + :nintendo_letter_a: пока на экране не появится предложение обновиться, соглашайтесь.<br>
+<img width="22" height="22" alt="L_button" src="https://github.com/user-attachments/assets/5b0be105-64f2-41a3-bbbb-6740c4bcc06f" /> + <img width="22" height="22" alt="R_button" src="https://github.com/user-attachments/assets/184372dc-5ede-4300-9cb1-1653dcc8010f" /> + <img width="22" height="22" alt="UP_button" src="https://github.com/user-attachments/assets/f710ed0b-5c77-4cdb-bc55-42c4b0ef153a" /> + <img width="20" height="20" alt="A_button" src="https://github.com/user-attachments/assets/a31d1941-31ff-46d0-80f7-8de681181444" /> пока на экране не появится предложение обновиться, соглашайтесь.<br>
 16. Обновление прервется ошибкой - это нормально. Нажмите ОК, чтобы закрыть сообщение об ошибке.<br>
-17. Вы окажетесь в SafeB9SInstaller, введите комбинацию, запрашиваемую на верхнем экране. После установки, нажмите :nintendo_letter_a:<br>
+17. Вы окажетесь в SafeB9SInstaller, введите комбинацию, запрашиваемую на верхнем экране. После установки, нажмите <img width="20" height="20" alt="A_button" src="https://github.com/user-attachments/assets/a31d1941-31ff-46d0-80f7-8de681181444" /><br>
 
 ‼️Внимание! Не включайте пункт enable game patching до обновления консоли‼️<br>
 
-18. Вы окажетесь в меню настройки Luma, выставите параметры, как на фото ниже, после чего нажмите :nintendo_option_start:<br>
+18. Вы окажетесь в меню настройки Luma, выставите параметры, как на фото ниже, после чего нажмите <img width="25" height="25" alt="START" src="https://github.com/user-attachments/assets/62e2e4de-8371-48d4-ad49-aaf1c378b3bc" /><br>
 <img width="750" height="462" alt="luma_settings" src="https://github.com/user-attachments/assets/2b2acb2f-59df-4185-b013-e4230cafb92c" /><br>
 19. Восстановите ваши интернет-настройки, снова выставив «Нет» в настройках прокси.<br>
 20. Переходите к [⁠Завершение настройки](https://github.com/Dima353/Text/wiki/%D0%97%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8)<br>
