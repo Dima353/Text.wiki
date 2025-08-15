@@ -38,10 +38,10 @@ ssloth.nintendohomebrew.com<br>
 16. Обновление прервется ошибкой - это нормально. Нажмите ОК, чтобы закрыть сообщение об ошибке.<br>
 17. Вы окажетесь в SafeB9SInstaller, введите комбинацию, запрашиваемую на верхнем экране. После установки, нажмите <img width="20" height="20" alt="A_button" src="https://github.com/user-attachments/assets/a31d1941-31ff-46d0-80f7-8de681181444" /><br>
 
-> [!IMPORTANT]
+> [!Warning]
 > **Не включайте пункт `enable game patching` до обновления консоли!**<br>
 
 18. Вы окажетесь в меню настройки Luma, выставите параметры, как на фото ниже, после чего нажмите <img width="25" height="25" alt="START" src="https://github.com/user-attachments/assets/62e2e4de-8371-48d4-ad49-aaf1c378b3bc" /><br>
-<img width="750" height="462" alt="luma_settings" src="https://github.com/user-attachments/assets/2b2acb2f-59df-4185-b013-e4230cafb92c" /><br>
+<img width="700" height="412" alt="luma_settings" src="https://github.com/user-attachments/assets/2b2acb2f-59df-4185-b013-e4230cafb92c" /><br>
 19. Восстановите ваши интернет-настройки, снова выставив «Нет» в настройках прокси.<br>
 20. Переходите к [⁠Завершение настройки](https://github.com/Dima353/Text/wiki/%D0%97%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8)<br>
