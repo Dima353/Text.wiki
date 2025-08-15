@@ -1,4 +1,4 @@
-1. Скачайте архив 3DSsdFiles:<br>
+1. Скачайте архив `3DSsdFiles.zip`:<br>
 https://disk.yandex.ru/d/_eF2Gq-wmRFJzg<br>
 Альтернативная ссылка:<br>
 https://drive.google.com/file/d/1ggEZ3yfDFyPiR_-2a3ZmGV39QF685gTs/view?usp=drivesdk<br>
@@ -22,10 +22,10 @@ https://drive.google.com/file/d/1ggEZ3yfDFyPiR_-2a3ZmGV39QF685gTs/view?usp=drive
 <img width="320" height="240" alt="Step8" src="https://github.com/user-attachments/assets/a7ae9727-085c-4858-ba5c-7faea0b1332f" /><br>
 12. В пункте «Прокси-сервер» введите:<br>
 ssloth.nintendohomebrew.com<br>
-Порт - 8080<br>
+Порт - 8080 <br>
 <img width="320" height="240" alt="Step9" src="https://github.com/user-attachments/assets/8898b919-0a36-4e61-aeb1-175a5e8bd8ef" />
 <img width="320" height="240" alt="Step10" src="https://github.com/user-attachments/assets/2004e2a4-12f3-41c9-ae96-e71c7984d181" /><br>
-13. Нажмите ОК, затем Сохранить<br>
+13. Нажмите `ОК`, затем `Сохранить`<br>
 <img width="320" height="240" alt="Step10" src="https://github.com/user-attachments/assets/5a54c87c-e508-430f-a47f-8693d5efcfd8" />
 <img width="320" height="240" alt="Step11" src="https://github.com/user-attachments/assets/52441e71-77d9-49b5-8858-73e15ce233b3" /><br>
 14. Согласитесь на тест подключения, он должен пройти успешно<br>
@@ -38,7 +38,8 @@ ssloth.nintendohomebrew.com<br>
 16. Обновление прервется ошибкой - это нормально. Нажмите ОК, чтобы закрыть сообщение об ошибке.<br>
 17. Вы окажетесь в SafeB9SInstaller, введите комбинацию, запрашиваемую на верхнем экране. После установки, нажмите <img width="20" height="20" alt="A_button" src="https://github.com/user-attachments/assets/a31d1941-31ff-46d0-80f7-8de681181444" /><br>
 
-‼️Внимание! Не включайте пункт enable game patching до обновления консоли‼️<br>
+> [!IMPORTANT]
+> **Не включайте пункт `enable game patching` до обновления консоли!**<br>
 
 18. Вы окажетесь в меню настройки Luma, выставите параметры, как на фото ниже, после чего нажмите <img width="25" height="25" alt="START" src="https://github.com/user-attachments/assets/62e2e4de-8371-48d4-ad49-aaf1c378b3bc" /><br>
 <img width="750" height="462" alt="luma_settings" src="https://github.com/user-attachments/assets/2b2acb2f-59df-4185-b013-e4230cafb92c" /><br>
